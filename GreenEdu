@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenEdu - Học tập bền vững</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin: 0; padding: 0; background: #f5fef5; }
+    header { background: #27ae60; color: white; padding: 30px 15px; }
+    h1 { margin: 0; font-size: 2.2rem; }
+    section { padding: 30px 15px; }
+    input { padding: 10px; margin: 5px; width: 250px; border: 1px solid #ccc; border-radius: 5px; }
+    button { padding: 10px 20px; background: #27ae60; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #2ecc71; }
+    footer { margin-top: 30px; background: #2c3e50; color: white; padding: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌱 GreenEdu</h1>
+    <p>Nền tảng học tập bền vững cho thế hệ xanh</p>
+  </header>
+
+  <section>
+    <h2>Đăng ký quan tâm</h2>
+    <input type="text" id="nameInput" placeholder="Tên của bạn">
+    <input type="email" id="emailInput" placeholder="Email của bạn">
+    <button onclick="registerUser()">Gửi</button>
+    <p id="output"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 GreenEdu. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function registerUser() {
+      const name = document.getElementById("nameInput").value;
+      const email = document.getElementById("emailInput").value;
+      const output = document.getElementById("output");
+
+      if (name && email) {
+        output.textContent = `Cảm ơn ${name}! GreenEdu sẽ liên hệ qua email: ${email}`;
+        output.style.color = "green";
+      } else {
+        output.textContent = "Vui lòng nhập đủ tên và email.";
+        output.style.color = "red";
+      }
+    }
+  </script>
+</body>
+</html>
